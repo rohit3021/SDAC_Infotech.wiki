@@ -50,7 +50,3 @@ If you run into any issues, please:
 - Contact us at [support@yourproject.com](mailto:support@yourproject.com) for further assistance.
 
 ---
-
-## License
-
-This project is licensed under the **[MIT License](https://opensource.org/licenses/MIT)**. Please see the LICENSE file for more details.
